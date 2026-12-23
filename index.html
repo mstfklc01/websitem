@@ -1,258 +1,361 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mustafa Kılıç | Kişisel Portfolyo</title>
-  <meta name="description" content="Mustafa Kılıç — Kişisel portfolyo, projeler ve iletişim bilgileri." />
+  <meta name="description" content="Mustafa Kılıç — Sade, kullanıcı odaklı web geliştirme çalışmaları ve iletişim bilgileri." />
+
+  <!-- Google Fonts: DM Serif Display + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- Özel Stiller -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
-
-  <header class="site-header" id="top">
-    <div class="container nav-wrap">
-      <a href="#top" class="logo">MK<span>.</span></a>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+  <!-- Üst Menü (Bootstrap Navbar) -->
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#top">
+        Mustafa Kılıç<span class="brand-dot">.</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menüyü aç/kapat">
+        <span class="navbar-toggler-icon"></span>
       </button>
-
-      <nav class="nav" id="navMenu">
-        <a href="#hakkimda">Hakkımda</a>
-        <a href="#yetenekler">Yetenekler</a>
-        <a href="#projeler">Projeler</a>
-        <a href="#iletisim" class="btn btn-sm btn-outline">İletişim</a>
-      </nav>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="#hakkimda">Hakkımda</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#yetenekler">Yetenekler</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projeler">Projeler</a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-accent btn-sm px-3" href="#iletisim">İletişime Geç</a>
+          </li>
+        </ul>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <main>
-    <section class="hero container">
-      <div class="hero-content fade-in">
-        <p class="badge">Yeni projelere ve iş birliklerine açığım</p>
-        <h1>Merhaba, ben <span class="gradient-text">Mustafa Kılıç</span>.</h1>
-        <p class="hero-subtitle">
-          Modern, hızlı ve kullanıcı odaklı web deneyimleri geliştiren bir geliştiriciyim.
-          Fikirleri temiz kod ve şık tasarımla gerçeğe dönüştürüyorum.
-        </p>
-        <div class="hero-actions">
-          <a href="#projeler" class="btn btn-primary">Projelerimi Gör</a>
-          <a href="#iletisim" class="btn btn-secondary">Bana Ulaş</a>
-        </div>
-      </div>
-
-      <div class="hero-card fade-in">
-        <div class="avatar-ring">
-          <div class="avatar">MK</div>
-        </div>
-        <div class="stats">
-          <div class="stat">
-            <span class="stat-value">10+</span>
-            <span class="stat-label">Proje</span>
-          </div>
-          <div class="stat">
-            <span class="stat-value">2+</span>
-            <span class="stat-label">Yıl Deneyim</span>
-          </div>
-          <div class="stat">
-            <span class="stat-value">%100</span>
-            <span class="stat-label">Özen</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="hakkimda">
-      <div class="section-heading fade-in">
-        <span class="section-tag">Hakkımda</span>
-        <h2>Kısaca Ben</h2>
-      </div>
-      <div class="about-grid">
-        <div class="card fade-in">
-          <p>
-            Teknolojiye ve yazılım geliştirmeye meraklı biriyim. Kullanıcıların keyifle
-            vakit geçirdiği, mobil uyumlu ve performanslı web siteleri tasarlamayı seviyorum.
-          </p>
-          <p>
-            Her projede sadelik, okunabilirlik ve sürdürülebilirlik ilkelerine öncelik
-            veriyorum. Bu bölümü kendi hikâyeniz, eğitiminiz ve hedeflerinizle kolayca
-            güncelleyebilirsiniz.
-          </p>
-        </div>
-        <div class="card info-list fade-in">
-          <div class="info-item">
-            <span class="info-label">Konum</span>
-            <span class="info-value">Türkiye</span>
-          </div>
-          <div class="info-item">
-            <span class="info-label">Odak</span>
-            <span class="info-value">Web Geliştirme &amp; Arayüz Tasarımı</span>
-          </div>
-          <div class="info-item">
-            <span class="info-label">E-posta</span>
-            <span class="info-value">ornek@email.com</span>
-          </div>
-          <div class="info-item">
-            <span class="info-label">Durum</span>
-            <span class="info-value status-available">İş birliğine açık</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="yetenekler">
-      <div class="section-heading fade-in">
-        <span class="section-tag">Yetenekler</span>
-        <h2>Kullandığım Teknolojiler</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="card skill-card fade-in">
-          <h3>Frontend</h3>
-          <div class="tags">
-            <span class="tag">HTML5</span>
-            <span class="tag">CSS3</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Responsive Tasarım</span>
-          </div>
-        </div>
-        <div class="card skill-card fade-in">
-          <h3>Araçlar &amp; Yayınlama</h3>
-          <div class="tags">
-            <span class="tag">Git</span>
-            <span class="tag">GitHub</span>
-            <span class="tag">GitHub Pages</span>
-            <span class="tag">VS Code</span>
-          </div>
-        </div>
-        <div class="card skill-card fade-in">
-          <h3>Tasarım İlkeleri</h3>
-          <div class="tags">
-            <span class="tag">UI / UX</span>
-            <span class="tag">Koyu Tema</span>
-            <span class="tag">Erişilebilirlik</span>
-            <span class="tag">Performans</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="projeler">
-      <div class="section-heading fade-in">
-        <span class="section-tag">Projeler</span>
-        <h2>Seçili Çalışmalar</h2>
-      </div>
-      <div class="projects-grid">
-        <article class="card project-card fade-in">
-          <div class="project-top">
-            <span class="project-index">01</span>
-            <div class="project-links">
-              <a href="#" aria-label="GitHub bağlantısı">GitHub ↗</a>
-              <a href="#" aria-label="Canlı demo bağlantısı">Demo ↗</a>
+  <main id="top">
+    <!-- Hero Bölümü -->
+    <section class="hero-section py-5">
+      <div class="container py-lg-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="eyebrow mb-3 d-inline-flex align-items-center gap-2">
+              <span class="status-dot"></span> Yeni projelere ve iş birliklerine açık
+            </span>
+            <h1 class="hero-title mb-4">
+              Sade, anlaşılır ve <br class="d-none d-md-inline" />
+              gerçek insanlara dokunan web siteleri.
+            </h1>
+            <p class="hero-lead mb-4">
+              Merhaba, ben <strong>Mustafa Kılıç</strong>. Karmaşadan uzak, mobilde ve masaüstünde
+              rahatça okunan, hızlı çalışan web arayüzleri tasarlıyor ve geliştiriyorum.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#projeler" class="btn btn-accent btn-lg px-4">
+                Çalışmalarımı İncele <i class="bi bi-arrow-down-short ms-1"></i>
+              </a>
+              <a href="#iletisim" class="btn btn-outline-warm btn-lg px-4">
+                Merhaba De
+              </a>
             </div>
           </div>
-          <h3>Kişisel Portfolyo Sitesi</h3>
-          <p>
-            Saf HTML, CSS ve JavaScript ile hazırlanmış, mobil uyumlu ve modern koyu temalı
-            kişisel portfolyo web sitesi.
-          </p>
-          <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">JavaScript</span>
-          </div>
-        </article>
 
-        <article class="card project-card fade-in">
-          <div class="project-top">
-            <span class="project-index">02</span>
-            <div class="project-links">
-              <a href="#" aria-label="GitHub bağlantısı">GitHub ↗</a>
-              <a href="#" aria-label="Canlı demo bağlantısı">Demo ↗</a>
+          <div class="col-lg-5">
+            <div class="card profile-card border-0 p-4">
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <div class="profile-monogram">MK</div>
+                <div>
+                  <h2 class="h5 mb-1">Mustafa Kılıç</h2>
+                  <p class="mb-0 text-muted-warm small">Web Geliştirici · Türkiye</p>
+                </div>
+              </div>
+              <p class="text-muted-warm small mb-4">
+                “İyi bir web sitesi bağırmaz; ziyaretçisine ne aradığını zahmetsizce buldurur
+                ve kendini güvende hissettirir.”
+              </p>
+              <div class="row g-3 text-center pt-3 border-top border-warm">
+                <div class="col-4">
+                  <div class="fw-bold fs-4">10+</div>
+                  <div class="small text-muted-warm">Proje</div>
+                </div>
+                <div class="col-4">
+                  <div class="fw-bold fs-4">2+</div>
+                  <div class="small text-muted-warm">Yıl</div>
+                </div>
+                <div class="col-4">
+                  <div class="fw-bold fs-4">TR</div>
+                  <div class="small text-muted-warm">Konum</div>
+                </div>
+              </div>
             </div>
           </div>
-          <h3>Görev Takip Uygulaması</h3>
-          <p>
-            Günlük görevleri ekleme, tamamlama ve filtreleme imkânı sunan sade ve hızlı bir
-            tarayıcı uygulaması.
-          </p>
-          <div class="tags">
-            <span class="tag">JavaScript</span>
-            <span class="tag">LocalStorage</span>
-            <span class="tag">CSS Grid</span>
-          </div>
-        </article>
-
-        <article class="card project-card fade-in">
-          <div class="project-top">
-            <span class="project-index">03</span>
-            <div class="project-links">
-              <a href="#" aria-label="GitHub bağlantısı">GitHub ↗</a>
-              <a href="#" aria-label="Canlı demo bağlantısı">Demo ↗</a>
-            </div>
-          </div>
-          <h3>Örnek Landing Page</h3>
-          <p>
-            Bir ürün veya hizmet için tasarlanmış, dönüşüm odaklı ve animasyonlu modern
-            açılış sayfası.
-          </p>
-          <div class="tags">
-            <span class="tag">HTML5</span>
-            <span class="tag">CSS3</span>
-            <span class="tag">Responsive</span>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section class="section container" id="iletisim">
-      <div class="card contact-card fade-in">
-        <div class="section-heading">
-          <span class="section-tag">İletişim</span>
-          <h2>Birlikte Çalışalım</h2>
-          <p>
-            Bir proje fikriniz, sorunuz veya sadece merhaba demek için aşağıdaki formdan ya da
-            e-posta adresimden bana ulaşabilirsiniz.
-          </p>
+    <!-- Hakkımda Bölümü -->
+    <section id="hakkimda" class="py-5 section-border">
+      <div class="container py-lg-4">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-4">
+            <span class="section-label">Hakkımda</span>
+            <h2 class="section-title mt-2">Kısaca hikâyem</h2>
+          </div>
+          <div class="col-lg-8">
+            <div class="row g-4">
+              <div class="col-md-7">
+                <p class="text-muted-warm mb-3">
+                  Web geliştirmeye duyduğum merakla başladığım bu yolculukta, görsel gösterişten çok
+                  kullanıcı rahatlığına ve temiz kod yapısına önem veriyorum.
+                </p>
+                <p class="text-muted-warm mb-0">
+                  Her projede önce “Bunu kullanacak kişi ne hisseder?” diye soruyorum. Bu alanı
+                  kendi deneyimleriniz, okulunuz veya hedeflerinizle kolayca güncelleyebilirsiniz.
+                </p>
+              </div>
+              <div class="col-md-5">
+                <div class="card surface-card border-0 p-3">
+                  <ul class="list-unstyled mb-0 small info-list">
+                    <li class="d-flex justify-content-between py-2 border-bottom border-warm">
+                      <span class="text-muted-warm">Konum</span>
+                      <span class="fw-medium">Türkiye</span>
+                    </li>
+                    <li class="d-flex justify-content-between py-2 border-bottom border-warm">
+                      <span class="text-muted-warm">Odak</span>
+                      <span class="fw-medium">Web &amp; Arayüz</span>
+                    </li>
+                    <li class="d-flex justify-content-between py-2 border-bottom border-warm">
+                      <span class="text-muted-warm">E-posta</span>
+                      <span class="fw-medium">ornek@email.com</span>
+                    </li>
+                    <li class="d-flex justify-content-between pt-2">
+                      <span class="text-muted-warm">Durum</span>
+                      <span class="fw-medium text-sage">Uygun</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yetenekler Bölümü -->
+    <section id="yetenekler" class="py-5 section-border">
+      <div class="container py-lg-4">
+        <div class="mb-4">
+          <span class="section-label">Yetenekler</span>
+          <h2 class="section-title mt-2">Neler kullanıyorum?</h2>
         </div>
 
-        <form class="contact-form" id="contactForm">
-          <div class="form-row">
-            <label for="name">Ad Soyad</label>
-            <input type="text" id="name" name="name" placeholder="Adınız Soyadınız" required />
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card surface-card border-0 h-100 p-4">
+              <div class="icon-box mb-3"><i class="bi bi-layout-text-window-reverse"></i></div>
+              <h3 class="h5 mb-2">Ön Yüz Geliştirme</h3>
+              <p class="text-muted-warm small mb-3">
+                Temiz, semantik ve her ekran boyutuna uyumlu arayüzler.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">CSS3</span>
+                <span class="skill-pill">Bootstrap 5</span>
+                <span class="skill-pill">JavaScript</span>
+              </div>
+            </div>
           </div>
-          <div class="form-row">
-            <label for="email">E-posta</label>
-            <input type="email" id="email" name="email" placeholder="ornek@email.com" required />
+
+          <div class="col-md-4">
+            <div class="card surface-card border-0 h-100 p-4">
+              <div class="icon-box mb-3"><i class="bi bi-git"></i></div>
+              <h3 class="h5 mb-2">Araçlar &amp; Yayınlama</h3>
+              <p class="text-muted-warm small mb-3">
+                Sürüm kontrolü ve projeleri düzenli biçimde canlıya alma.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="skill-pill">Git</span>
+                <span class="skill-pill">GitHub</span>
+                <span class="skill-pill">GitHub Pages</span>
+                <span class="skill-pill">VS Code</span>
+              </div>
+            </div>
           </div>
-          <div class="form-row">
-            <label for="message">Mesaj</label>
-            <textarea id="message" name="message" rows="4" placeholder="Mesajınızı buraya yazın..." required></textarea>
+
+          <div class="col-md-4">
+            <div class="card surface-card border-0 h-100 p-4">
+              <div class="icon-box mb-3"><i class="bi bi-eye"></i></div>
+              <h3 class="h5 mb-2">Tasarım Yaklaşımı</h3>
+              <p class="text-muted-warm small mb-3">
+                Gözü yormayan tipografi, dengeli boşluklar ve okunabilirlik.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="skill-pill">UI / UX</span>
+                <span class="skill-pill">Erişilebilirlik</span>
+                <span class="skill-pill">Responsive</span>
+                <span class="skill-pill">Performans</span>
+              </div>
+            </div>
           </div>
-          <button type="submit" class="btn btn-primary">Mesaj Gönder</button>
-          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
-        </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projeler Bölümü -->
+    <section id="projeler" class="py-5 section-border">
+      <div class="container py-lg-4">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="section-label">Projeler</span>
+            <h2 class="section-title mt-2 mb-0">Seçili çalışmalar</h2>
+          </div>
+          <a href="https://github.com/mstfklc01" target="_blank" rel="noopener noreferrer" class="text-muted-warm text-decoration-none small link-warm">
+            Tüm GitHub repolarım <i class="bi bi-arrow-up-right ms-1"></i>
+          </a>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="card project-card border-0 h-100 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="project-num">01</span>
+                <div class="d-flex gap-3 small">
+                  <a href="https://github.com/mstfklc01/websitem" target="_blank" rel="noopener noreferrer" class="link-warm">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="https://mstfklc01.github.io/websitem/" target="_blank" rel="noopener noreferrer" class="link-warm">Demo <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+              <h3 class="h5 mb-2">Kişisel Portfolyo Sitesi</h3>
+              <p class="text-muted-warm small mb-3">
+                Bootstrap 5 ile oluşturulmuş, doğal ve sıcak koyu tonlara sahip kişisel portfolyo sitesi.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="skill-pill">Bootstrap 5</span>
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">CSS3</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="card project-card border-0 h-100 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="project-num">02</span>
+                <div class="d-flex gap-3 small">
+                  <a href="#" class="link-warm">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" class="link-warm">Demo <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+              <h3 class="h5 mb-2">Görev Takip Uygulaması</h3>
+              <p class="text-muted-warm small mb-3">
+                Günlük işleri kolayca ekleyip tamamlamaya yarayan sade ve hızlı bir tarayıcı aracı.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="skill-pill">JavaScript</span>
+                <span class="skill-pill">LocalStorage</span>
+                <span class="skill-pill">Bootstrap</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="card project-card border-0 h-100 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="project-num">03</span>
+                <div class="d-flex gap-3 small">
+                  <a href="#" class="link-warm">GitHub <i class="bi bi-arrow-up-right"></i></a>
+                  <a href="#" class="link-warm">Demo <i class="bi bi-arrow-up-right"></i></a>
+                </div>
+              </div>
+              <h3 class="h5 mb-2">Tanıtım / Açılış Sayfası</h3>
+              <p class="text-muted-warm small mb-3">
+                Bir proje veya küçük işletme için hazırlanmış, samimi ve güven veren tanıtım sayfası.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">Bootstrap Grid</span>
+                <span class="skill-pill">Responsive</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section id="iletisim" class="py-5 section-border">
+      <div class="container py-lg-4">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card surface-card border-0 p-4 p-md-5">
+              <div class="mb-4">
+                <span class="section-label">İletişim</span>
+                <h2 class="section-title mt-2">Bir mesaj bırakın</h2>
+                <p class="text-muted-warm mb-0">
+                  Bir fikriniz, sorunuz ya da iş birliği teklifiniz varsa yazabilirsiniz.
+                </p>
+              </div>
+
+              <form id="contactForm" class="row g-3" novalidate>
+                <div class="col-md-6">
+                  <label for="name" class="form-label small fw-medium">Ad Soyad</label>
+                  <input type="text" class="form-control form-control-warm" id="name" placeholder="Adınız Soyadınız" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label small fw-medium">E-posta</label>
+                  <input type="email" class="form-control form-control-warm" id="email" placeholder="ornek@email.com" required />
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label small fw-medium">Mesajınız</label>
+                  <textarea class="form-control form-control-warm" id="message" rows="4" placeholder="Kısaca ne konuşmak istediğinizi yazın..." required></textarea>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3 pt-1">
+                  <button type="submit" class="btn btn-accent px-4">
+                    <i class="bi bi-send me-2"></i>Mesaj Gönder
+                  </button>
+                  <span id="formNote" class="small text-sage" role="status" aria-live="polite"></span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-wrap">
-      <p>© <span id="year"></span> Mustafa Kılıç. Tüm hakları saklıdır.</p>
-      <div class="social-links">
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:ornek@email.com">E-posta</a>
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="py-4 section-border">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-3 small text-muted-warm">
+      <div>© <span id="year"></span> Mustafa Kılıç.</div>
+      <div class="d-flex gap-4">
+        <a href="https://github.com/mstfklc01" target="_blank" rel="noopener noreferrer" class="link-warm">
+          <i class="bi bi-github me-1"></i>GitHub
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="link-warm">
+          <i class="bi bi-linkedin me-1"></i>LinkedIn
+        </a>
+        <a href="mailto:ornek@email.com" class="link-warm">
+          <i class="bi bi-envelope me-1"></i>E-posta
+        </a>
       </div>
     </div>
   </footer>
 
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
